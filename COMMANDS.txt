@@ -1,0 +1,21 @@
+CSE343 Lab 10 - commands (PowerShell)
+
+1) Put this folder inside your repo folder, then from the repo root:
+
+git status
+git add .
+git commit -m "lab10"
+git push
+
+2) Wait for GitHub Actions: the "CI" workflow runs npm ci, npm test, and docker build.
+   Take one screenshot of the green run.
+
+3) To see a red run: break the test on purpose (change "ok" to "bad" in app.test.js),
+   push, screenshot the red run, then undo the change and push again.
+
+4) Railway: New Project -> Deploy from GitHub repo -> pick the repo.
+   It builds from the Dockerfile automatically.
+   Settings -> Networking -> Generate Domain.
+   Open https://<your-domain>/api/health -> should return {"status":"ok"}
+
+5) Optional, locally: docker compose up --build   (API on 5000 + MongoDB)
